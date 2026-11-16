@@ -36,6 +36,20 @@ class hooks_ksf_FA_HRM extends hooks
         set_ext_domain();
     }
 
+    /**
+     * hrm_register_tabs - allows sub-modules to register their tabs with HRM app shell.
+     *
+     * @param array &$data Modified by reference; 'tabs' array is appended to.
+     */
+    function hrm_register_tabs(&$data)
+    {
+        if (!isset($data['tabs']) || !is_array($data['tabs'])) {
+            $data['tabs'] = [];
+        }
+        // HRM core tabs are already registered via hrm_app() in install_tabs(),
+        // so HRM itself does not contribute additional tabs here.
+    }
+
     function install_access()
     {
         $security_sections[SS_ksf_FA_HRM] = _("HRM Management");
