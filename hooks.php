@@ -18,7 +18,7 @@ if (file_exists(__DIR__ . '/vendor/autoload.php')) {
 use ksfraser\FrontAccounting\Common\Traits\WorkflowHooksTrait;
 use ksfraser\FrontAccounting\Common\Traits\CrudOperationsTrait;
 
-define('SS_ksf_FA_HRM', 117 << 8);
+define('SS_KSF_HRM', 117 << 8);
 define('KSF_HRM_MODULE_NAME', 'ksf_FA_HRM');
 define('KSF_HRM_CAPABILITIES', 'employee,department,position,grade,payroll,benefit,leave,recruitment,commission');
 
@@ -52,40 +52,40 @@ class hooks_ksf_FA_HRM extends hooks
 
     function install_access()
     {
-        $security_sections[SS_ksf_FA_HRM] = _("HRM Management");
+        $security_sections[SS_KSF_HRM] = _("HRM Management");
 
         $security_areas['SA_ksf_FA_HRMVIEW'] = array(
-            SS_ksf_FA_HRM | 1, _("View HRM")
+            SS_KSF_HRM | 1, _("View HRM")
         );
         $security_areas['SA_ksf_FA_HRMMANAGE'] = array(
-            SS_ksf_FA_HRM | 2, _("Manage HRM")
+            SS_KSF_HRM | 2, _("Manage HRM")
         );
-        $security_areas['SA_HRM_EMPLOYEE'] = array(
-            SS_ksf_FA_HRM | 3, _("Employees")
+        $security_areas['SA_KSF_HRM_EMPLOYEE'] = array(
+            SS_KSF_HRM | 3, _("Employees")
         );
-        $security_areas['SA_HRM_DEPARTMENT'] = array(
-            SS_ksf_FA_HRM | 4, _("Departments")
+        $security_areas['SA_KSF_HRM_DEPARTMENT'] = array(
+            SS_KSF_HRM | 4, _("Departments")
         );
-        $security_areas['SA_HRM_PAYROLL'] = array(
-            SS_ksf_FA_HRM | 5, _("Payroll")
+        $security_areas['SA_KSF_HRM_PAYROLL'] = array(
+            SS_KSF_HRM | 5, _("Payroll")
         );
-        $security_areas['SA_HRM_BENEFITS'] = array(
-            SS_ksf_FA_HRM | 6, _("Benefits")
+        $security_areas['SA_KSF_HRM_BENEFITS'] = array(
+            SS_KSF_HRM | 6, _("Benefits")
         );
-        $security_areas['SA_HRM_LEAVE'] = array(
-            SS_ksf_FA_HRM | 7, _("Leave Management")
+        $security_areas['SA_KSF_HRM_LEAVE'] = array(
+            SS_KSF_HRM | 7, _("Leave Management")
         );
         $security_areas['SA_LEAVE_APPROVE'] = array(
-            SS_ksf_FA_HRM | 11, _("Approve Leave")
+            SS_KSF_HRM | 11, _("Approve Leave")
         );
-        $security_areas['SA_HRM_RECRUITMENT'] = array(
-            SS_ksf_FA_HRM | 8, _("Recruitment")
+        $security_areas['SA_KSF_HRM_RECRUITMENT'] = array(
+            SS_KSF_HRM | 8, _("Recruitment")
         );
-        $security_areas['SA_HRM_TEAMS'] = array(
-            SS_ksf_FA_HRM | 9, _("Teams")
+        $security_areas['SA_KSF_HRM_TEAMS'] = array(
+            SS_KSF_HRM | 9, _("Teams")
         );
-        $security_areas['SA_HRM_ROLES'] = array(
-            SS_ksf_FA_HRM | 10, _("Roles")
+        $security_areas['SA_KSF_HRM_ROLES'] = array(
+            SS_KSF_HRM | 10, _("Roles")
         );
 
         return array($security_areas, $security_sections);
