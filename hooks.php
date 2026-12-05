@@ -9,7 +9,7 @@
  */
 
 require_once __DIR__ . '/ComposerDependencies.php';
-\ksfraser\FrontAccounting\HRM\Utils\ComposerDependencies::ensure(__DIR__);
+\ksfraser\FrontAccounting\Common\Utils\ComposerDependencies::ensure(__DIR__);
 
 if (file_exists(__DIR__ . '/vendor/autoload.php')) {
     require_once __DIR__ . '/vendor/autoload.php';
