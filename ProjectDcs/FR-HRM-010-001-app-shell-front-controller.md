@@ -156,3 +156,9 @@ convention.
   into `0_hrm_benefits` (benefit_id 1, empty code/name). Deleted; table
   confirmed back to 0 rows. Mutation probes should only target routes that
   refuse.
+
+## Relationships
+
+**Parent:** `ksf_FA_HRM/ProjectDcs/BR-HRM-010-single-front-controller-and-tab-consolidation.md`
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-010-001-adopt-single-front-controller-and-tab-pattern.md`
+**Tests:** UAT-HRM-009

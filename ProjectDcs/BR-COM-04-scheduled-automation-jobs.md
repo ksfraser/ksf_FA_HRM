@@ -181,3 +181,8 @@ no-op 'skipped' job.
 - S4 gap; feeds H2 payroll run, H3 leave accrual, C4 quote expiry
 - AGENTS.md §FA-extension mechanics (SQL uses literal `0_`, verified vs
   `db_import()` behavior)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-001-001-handle-a-leave-request-and-approval.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-003-001-run-payroll-gross-to-net.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-006-001-produce-hrm-dashboards-and-reports.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-007-002-manage-training-and-certification.md`
+**Tests:** UAT-HRM-001, UAT-HRM-003, UAT-HRM-006, UAT-HRM-007

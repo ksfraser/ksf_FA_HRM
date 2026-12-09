@@ -195,3 +195,8 @@ discipline in BR-007.)
   tables)
 - H3 gap; feeds H5 timesheet integration (uses the same day book) and H9
   (contract artifacts for approved/rejected audit trail).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-001-001-handle-a-leave-request-and-approval.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-008-001-employee-self-service-portal.md`
+**Tests:** UAT-HRM-001, UAT-HRM-008

@@ -34,6 +34,10 @@ Want/Need to be able to xref timesheets and timetracking. Need a policy whether 
 
 ## Relationships
 
+**Tests:** UAT-HRM-010
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-011-001-import-orangehrm-employees.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

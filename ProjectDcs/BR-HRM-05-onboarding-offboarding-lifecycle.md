@@ -144,3 +144,8 @@ post-actions:
   BR-HRM-01 (leave freeze), BR-HRM-03 (final payroll proration),
   BR-COM-04 (hire-date/probation clock jobs)
 - H6 gap; feeds H8 portal (employee sees own checklist), H9 (exit artifacts).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-005-001-onboard-and-offboard-an-employee.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-008-001-employee-self-service-portal.md`
+**Tests:** UAT-HRM-005, UAT-HRM-008

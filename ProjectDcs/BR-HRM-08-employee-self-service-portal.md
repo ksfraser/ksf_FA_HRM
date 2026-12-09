@@ -134,3 +134,8 @@ the DRY payoff of putting workflow on the substrate first.
   cards reuse turnover resolver), BR-HRM-03 (payslips)
 - S5+H9 gaps; the portal consumes the whole HRM substrate as its read/write
   surface. With this BR, every H* gap is closed.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-008-001-employee-self-service-portal.md`
+**Tests:** UAT-HRM-008

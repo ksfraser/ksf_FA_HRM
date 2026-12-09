@@ -18,6 +18,10 @@ As a supplier, the employee is providing "time" (a charge/service and therefore 
 
 ## Relationships
 
+**Tests:** UAT-HRM-011
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-012-001-assign-an-employee-type-to-a-contact.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

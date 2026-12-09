@@ -110,3 +110,8 @@ BR-HRM-08 portal KPI — defined once, SRP/DRY. Internally one pass.
 - BR-HRM-01/03/05 (leave balance, payroll, turnover source data), BR-COM-01
   (`get_dto_list` criteria + labels), C7 (CRM dashboard follows same pattern)
 - H7 gap; feeds H8 portal KPIs. Optional BR-COM-04 cache job later.
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-006-001-produce-hrm-dashboards-and-reports.md`
+**Tests:** UAT-HRM-006

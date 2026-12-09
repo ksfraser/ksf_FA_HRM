@@ -216,3 +216,8 @@ Specifics:
   (onboarding broadcast consumer), BR-COM-04 (opens_at/offer-expiry jobs)
 - H1 gap; feeds H6 offboarding symmetry, C1 funnel (candidate→lead
   relevance), C8 activity chaining (applicant as contact activity subject).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-002-001-run-the-recruitment-ats.md`
+**Tests:** UAT-HRM-002

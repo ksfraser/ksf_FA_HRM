@@ -8,6 +8,11 @@ Companion docs: `AGENTS.md` / `AGENTS_ARCH.md` (shared module conventions),
 
 ---
 
+> **Note:** the BR-HRM-* and BR-COM-* requirement docs referenced below live in the
+> owning modules, not in this repo — `ksf_FA_HRM/ProjectDcs/` (BR-HRM, BR-COM) and
+> `ksf_FA_ProjectManagement/ProjectDcs/` (BR-006, FR-006). Exact duplicate copies
+> were removed from `ksf_FA_CRM/ProjectDcs/` during the 2026 BABOK cleanup.
+
 ## 1. Positioning note (who we are NOT behind)
 
 - **webERP** and **Notrinos** are operations-first. webERP ships no built-in

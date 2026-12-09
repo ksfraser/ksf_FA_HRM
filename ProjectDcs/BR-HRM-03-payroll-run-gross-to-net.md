@@ -178,3 +178,8 @@ $net = round($gross - $deductions, 2);
   BR-HRM-06 (payroll summary report), BR-HRM-07 (payroll→training cost
   attribution optional)
 - H2 gap; feeds H5 (timesheet→payroll), H9 (payslip as contract artifact).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-003-001-run-payroll-gross-to-net.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-004-001-integrate-timesheets-into-payroll.md`
+**Tests:** UAT-HRM-003, UAT-HRM-004

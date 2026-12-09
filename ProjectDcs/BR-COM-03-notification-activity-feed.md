@@ -173,3 +173,8 @@ lazily (0 placeholder row; materialized on first read poll — cheap, since
 - BR-COM-01 (`get_dto` for dto-field recipients; step-row authoring)
 - S3 gap; feeds H3 leave, C4 quote approval, C5 helpdesk triage
 - BR-COM-04 (digests + scheduled reminder polls) — declared out of scope v1
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-001-001-handle-a-leave-request-and-approval.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-002-001-run-the-recruitment-ats.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-005-001-onboard-and-offboard-an-employee.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-008-001-employee-self-service-portal.md`
+**Tests:** UAT-HRM-001, UAT-HRM-002, UAT-HRM-005, UAT-HRM-008

@@ -276,3 +276,8 @@ stays module-agnostic and every module keeps ownership of its own DTOs.
 - BR-007 (cross-module event-close hook; this generalizes it)
 - S1 workflow engine; S2 approval state machine (BR-COM-02 builds on the
   `create ApprovalTask` leg)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-001-001-handle-a-leave-request-and-approval.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-002-001-run-the-recruitment-ats.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-006-001-produce-hrm-dashboards-and-reports.md`
+**Tests:** UAT-HRM-001, UAT-HRM-002, UAT-HRM-006

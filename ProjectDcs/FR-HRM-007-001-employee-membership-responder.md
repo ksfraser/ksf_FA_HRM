@@ -33,3 +33,9 @@ without Timesheets or EmployeePay reading HRM tables directly.
 - AZZ: email not in `0_crm_persons` -> unclassified (no false member).
 - BON: responder throws -> caller continues (fault tolerance).
 - CAN: worked-window view rows are append-only and never mutate EventClosedDto.
+
+## Relationships
+
+**Parent:** `ksf_FA_HRM/ProjectDcs/BR-HRM-07-training-certification-catalog.md`
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-007-001-training-classification.md`
+**Tests:** UAT-HRM-012

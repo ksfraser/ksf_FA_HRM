@@ -25,3 +25,10 @@ Module: ksf_FA_HRM (responder).
 
 ## Acceptance
 - ARI: exactly 2 members classified; contractor external; evidence rows for 2.
+
+## Relationships
+
+**Parent:** `ksf_FA_HRM/ProjectDcs/BR-HRM-07-training-certification-catalog.md`
+**Children:** _none_
+**Requirements covered:** BR-007, BR-HRM-07, FR-HRM-007-001
+**Tests:** UAT-HRM-012

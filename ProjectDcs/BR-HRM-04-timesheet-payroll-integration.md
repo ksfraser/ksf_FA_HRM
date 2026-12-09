@@ -138,3 +138,8 @@ as transition post-actions (data-defined), no module code beyond steps.
 - BR-HRM-03 (element feed + batch post sets the lock), BR-COM-02 (approval
   substrate), BR-COM-03 (notify), ksf_Timesheets existing entity/service
 - H5 gap; feeds BR-HRM-03 payslip accuracy and H7 reporting (hours summary).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-004-001-integrate-timesheets-into-payroll.md`
+**Tests:** UAT-HRM-004

@@ -21,7 +21,7 @@ Module: ksf_FA_HRM.
 
 HRM's four data-heavy screens (`leave`, `payroll`, `recruitment`, `reports`) were
 four procedural page scripts with four different control flows, and three of them
-were broken (§5 of `HRM_Page_Rebuild.md`). Users could not predict where the Edit
+were broken (§5 of `~/Documents/ksf_Architecture_Docs/HRM_Page_Rebuild.md`). Users could not predict where the Edit
 button would take them, and a save that failed validation left no message.
 
 The pattern is not new. It is the one `ksf_FA_CRM` already used
@@ -111,7 +111,7 @@ expose company-wide headcount and pay aggregates.
 onto the pager links it builds. HRM's controllers return `['tab']`, so links
 read `?page=3&tab=leave`. **A third-party tab on HRM must override
 `preserveParams()` the same way** or its pager will drop the tab — see
-`How_To_Add_Tabs_To_A_Module.md` §5.
+`~/Documents/ksf_Architecture_Docs/How_To_Add_Tabs_To_A_Module.md` §5.
 
 ## Acceptance
 
@@ -142,8 +142,14 @@ Recorded because they were pre-existing and are easy to reintroduce:
 
 ## Known gaps
 
-- **Not authenticated end-to-end in a browser** (`HRM_Page_Rebuild.md` §6).
+- **Not authenticated end-to-end in a browser** (`~/Documents/ksf_Architecture_Docs/HRM_Page_Rebuild.md` §6).
 - **Recruitment has no data model** — no schema invented.
 - **Leave requests are not on the leave tab** — that tab is leave balances.
 - **No CSRF token** anywhere in the pattern; `action=delete` is POST-only as the
   compensating control.
+
+## Relationships
+
+**Parent:** `ksf_FA_HRM/ProjectDcs/BR-HRM-010-single-front-controller-and-tab-consolidation.md`
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-010-001-adopt-single-front-controller-and-tab-pattern.md`
+**Tests:** UAT-HRM-009

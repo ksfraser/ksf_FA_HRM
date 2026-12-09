@@ -84,3 +84,8 @@ Concretely:
   `src/App/HrmAppShell.php`, `src/Controller/*TabController.php`,
   `src/Controller/FilteredTabController.php`, `src/Controller/TabActionRouting.php`
 - Tests: `tests/Unit/HrmFrontControllerTest.php` (32 cases)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-010-001-adopt-single-front-controller-and-tab-pattern.md`
+**Tests:** UAT-HRM-009

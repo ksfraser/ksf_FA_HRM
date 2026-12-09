@@ -144,3 +144,8 @@ H8 portal.
   (reminders), BR-HRM-06 (training cost in reports)
 - H8 gap; feeds H9 (cert record as managed artifact) and H8 portal (my
   certificates).
+
+## Relationships
+
+**Use Cases:** `ksf_FA_HRM/ProjectDcs/UC-HRM-007-001-training-classification.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-007-002-manage-training-and-certification.md`, `ksf_FA_HRM/ProjectDcs/UC-HRM-008-001-employee-self-service-portal.md`
+**Tests:** UAT-HRM-007, UAT-HRM-008, UAT-HRM-012
