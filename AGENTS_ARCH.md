@@ -1843,3 +1843,20 @@ splits, trait inventory), see the shared ecosystem docs — `MODULE_DIRECTORY.md
 `PACKAGIST.md`, `APP_TAB_ARCHITECTURE.md` — hardlinked into each repo per
 `AGENTS_APPENDIX.md` §Architecture-doc hardlinks. Keep ecosystem *facts* there,
 not here.
+
+## 15. Issue tracker (Mantis) — reference
+
+Legacy ideas/requirements/bugs are archived in MantisBT (for **reference only**,
+not as the active backlog):
+
+- **URL:** https://fhsws002.ksfraser.com/infra/software-devel/mantis/ (LAN: `192.168.1.66`).
+  Login required; credentials live in `AGENTS.local.md` (not committed).
+- **Master cross-reference:** `~/Documents/MANTIS_XREF.md` — maps every Mantis
+  item to its owning module/package repo (curated, per-item).
+- **Per-repo import log:** modules with imported items keep
+  `ProjectDcs/MANTIS-IMPORT.md`; each entry carries a `Source: mantis #NNNNNNN`
+  link. These are historical context — verify against current code, mint formal
+  `BR-/FR-/UT-` docs when promoted, and record supersession.
+- **Direction of flow:** new work is tracked in the owning repo, not Mantis.
+  When importing, the repo doc records `Source: mantis #N`, and a bugnote is
+  added to the Mantis issue recording the destination path.
