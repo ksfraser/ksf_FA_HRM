@@ -628,7 +628,13 @@ class hooks_ksf_FA_HRM extends hooks
             $service = new \ksfraser\FrontAccounting\HRM\Service\EventEmployeeMembershipService();
             $service->classifyAttendees($data, $opts);
         } catch (\Throwable $e) {
-            error_log('[ksf_FA_HRM] ksf_event_classify_attendees failed: ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => $this->module_name,
+                    'level' => 'error',
+                    'message' => '[ksf_FA_HRM] ksf_event_classify_attendees failed: ' . $e->getMessage(),
+                ]);
+            }
         }
     }
 
@@ -653,7 +659,13 @@ class hooks_ksf_FA_HRM extends hooks
             $service = new \ksfraser\FrontAccounting\HRM\Service\EventEmployeeMembershipService();
             $service->recordWorkedWindows($dto, $opts);
         } catch (\Throwable $e) {
-            error_log('[ksf_FA_HRM] ksf_event_closed failed: ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => $this->module_name,
+                    'level' => 'error',
+                    'message' => '[ksf_FA_HRM] ksf_event_closed failed: ' . $e->getMessage(),
+                ]);
+            }
         }
     }
 }
