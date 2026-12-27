@@ -74,11 +74,12 @@ class EventEmployeeMembershipService
             $rows = $this->repo->findPersonsByEmails($emails);
         } catch (\Throwable $e) {
             if (function_exists('hook_invoke_all')) {
-                hook_invoke_all('ksf_log', [
+                $payload = [
                     'module' => 'ksf_FA_HRM',
                     'level' => 'error',
                     'message' => '[ksf_FA_HRM] ksf_event_classify_attendees resolve failed: ' . $e->getMessage(),
-                ]);
+                ];
+                hook_invoke_all('ksf_log', $payload);
             }
             return;
         }
@@ -148,11 +149,12 @@ class EventEmployeeMembershipService
             return $count;
         } catch (\Throwable $e) {
             if (function_exists('hook_invoke_all')) {
-                hook_invoke_all('ksf_log', [
+                $payload = [
                     'module' => 'ksf_FA_HRM',
                     'level' => 'error',
                     'message' => '[ksf_FA_HRM] ksf_event_closed window append failed: ' . $e->getMessage(),
-                ]);
+                ];
+                hook_invoke_all('ksf_log', $payload);
             }
             return 0;
         }
